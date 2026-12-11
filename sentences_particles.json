@@ -423,12 +423,12 @@
     ]
   },
   {
-    "ja": "あ むこうから バスが 来ますよ",
+    "ja": "むこうから バスが 来ますよ",
     "category": "助詞",
     "group": "助詞練習",
-    "furigana": "あ むこう<mark>から</mark> バス<mark>が</mark> <ruby>来<rt>き</rt></ruby>ます<mark>よ</mark>",
-    "ja_html": "あ むこう<mark>から</mark> バス<mark>が</mark> 来ます<mark>よ</mark>",
-    "romaji": "a mukoukara basuga kimasuyo",
+    "furigana": "むこう<mark>から</mark> バス<mark>が</mark> <ruby>来<rt>き</rt></ruby>ます<mark>よ</mark>",
+    "ja_html": "むこう<mark>から</mark> バス<mark>が</mark> 来ます<mark>よ</mark>",
+    "romaji": "mukoukara basuga kimasuyo",
     "particles": [
       "から",
       "が",
